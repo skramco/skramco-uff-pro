@@ -3,40 +3,40 @@ import { loadTurnTimesData, turnTimesDataSchema } from "../content/turn-times"
 import { formatHoursMinutesValue, formatTurnTimeTileValue, turnTimeRangeBarPercent } from "./turn-times-display"
 
 const validPayload = {
-  asOf: "2026-12-04",
-  asOfLabel: "December 4, 2026",
+  asOf: "2026-12-07",
+  asOfLabel: "December 7, 2026",
   tiles: [
     {
       key: "setup",
       title: "Setup to underwriting",
-      value: "2:12",
+      value: "2:41",
       unit: "hours:minutes",
       basis: "typical business time",
       description: "File set up and in front of an underwriter",
-      rangeLow: "0:41",
-      rangeHigh: "5:36",
+      rangeLow: "0:51",
+      rangeHigh: "6:02",
       rangeUnit: "hours:minutes",
     },
     {
       key: "uw",
       title: "Underwriting decision",
-      value: "6:16",
+      value: "6:20",
       unit: "hours:minutes",
       basis: "typical business time",
       description: "From submission to first decision",
-      rangeLow: "4:32",
-      rangeHigh: "10:15",
+      rangeLow: "4:35",
+      rangeHigh: "10:31",
       rangeUnit: "hours:minutes",
     },
     {
       key: "ctc",
       title: "Clear to close",
-      value: "11.3",
+      value: "11.2",
       unit: "business days",
       basis: "typical business time",
       description: "After approval, once conditions are received",
       rangeLow: "7.9",
-      rangeHigh: "13.6",
+      rangeHigh: "13.8",
       rangeUnit: "business days",
     },
   ],
@@ -88,7 +88,7 @@ describe("turn-times range bar math", () => {
 describe("turn-times.json loader", () => {
   it("parses the documented shape", () => {
     const data = loadTurnTimesData(validPayload)
-    expect(data.asOf).toBe("2026-12-04")
+    expect(data.asOf).toBe("2026-12-07")
     expect(data.tiles).toHaveLength(3)
     expect(data.tiles.map((t) => t.key)).toEqual(["setup", "uw", "ctc"])
   })
