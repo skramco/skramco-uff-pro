@@ -3,8 +3,8 @@ import { loadTurnTimesData, turnTimesDataSchema } from "../content/turn-times"
 import { formatHoursMinutesValue, formatTurnTimeTileValue, turnTimeRangeBarPercent } from "./turn-times-display"
 
 const validPayload = {
-  asOf: "2026-12-07",
-  asOfLabel: "December 7, 2026",
+  asOf: "2026-12-08",
+  asOfLabel: "December 8, 2026",
   tiles: [
     {
       key: "setup",
@@ -20,12 +20,12 @@ const validPayload = {
     {
       key: "uw",
       title: "Underwriting decision",
-      value: "6:20",
+      value: "6:16",
       unit: "hours:minutes",
       basis: "typical business time",
       description: "From submission to first decision",
-      rangeLow: "4:35",
-      rangeHigh: "10:31",
+      rangeLow: "4:32",
+      rangeHigh: "10:32",
       rangeUnit: "hours:minutes",
     },
     {
@@ -35,7 +35,7 @@ const validPayload = {
       unit: "business days",
       basis: "typical business time",
       description: "After approval, once conditions are received",
-      rangeLow: "7.9",
+      rangeLow: "7.7",
       rangeHigh: "13.8",
       rangeUnit: "business days",
     },
@@ -88,7 +88,7 @@ describe("turn-times range bar math", () => {
 describe("turn-times.json loader", () => {
   it("parses the documented shape", () => {
     const data = loadTurnTimesData(validPayload)
-    expect(data.asOf).toBe("2026-12-07")
+    expect(data.asOf).toBe("2026-12-08")
     expect(data.tiles).toHaveLength(3)
     expect(data.tiles.map((t) => t.key)).toEqual(["setup", "uw", "ctc"])
   })
