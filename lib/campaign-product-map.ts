@@ -16,7 +16,6 @@ const TEXT_PRODUCT_RULES: { pattern: RegExp; slug: string }[] = [
   { pattern: /\busda\b/, slug: "usda" },
   { pattern: /\bconventional\b/, slug: "conventional" },
   { pattern: /\binvestor\b/, slug: "investor" },
-  { pattern: /\bhfa\b/, slug: "hfa" },
 ]
 
 function campaignHaystack(data: Pick<CampaignLandingPageData, "slug" | "title">): string {

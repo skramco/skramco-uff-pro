@@ -30,6 +30,7 @@ export type ProductDetail = {
   parameters: ProductParameter[]
   documentation: string[]
   relatedSlugs: string[]
+  references?: { href: string; label: string }[]
 }
 
 export type ProductListing = Pick<ProductDetail, "slug" | "name" | "offerings" | "summary" | "image"> & {

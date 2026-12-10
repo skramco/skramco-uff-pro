@@ -3,10 +3,12 @@ import Link from "next/link"
 import { getProduct, type ProductListing } from "@/content/products"
 
 export function ProductCard({ product, priority = false }: { product: ProductListing; priority?: boolean }) {
-  const detailHref = getProduct(product.slug)?.href ?? "/products"
+  const detail = getProduct(product.slug)
+  const detailHref = detail?.href ?? "/products"
+  const references = detail?.references ?? []
 
   return (
-    <article className="panel flex h-full flex-col overflow-hidden">
+    <article id={product.slug} className="panel flex h-full flex-col overflow-hidden">
       <Link href={detailHref} className="aspect-[16/10] overflow-hidden bg-muted">
         <Image
           src={product.image.src}
@@ -37,8 +39,22 @@ export function ProductCard({ product, priority = false }: { product: ProductLis
             </Link>
           </p>
         ) : null}
+        {references.length > 0 ? (
+          <div className="mt-4">
+            <p className="caption">References</p>
+            <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+              {references.map((reference) => (
+                <li key={reference.href}>
+                  <Link href={reference.href} className="text-sm font-medium text-accent hover:underline duration-150">
+                    {reference.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
         {product.matrices.length > 0 ? (
-          <div className="mt-4 border-t border-hairline pt-4">
+          <div id={`${product.slug}-matrices`} className="mt-4 border-t border-hairline pt-4">
             <p className="caption">Matrices</p>
             <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
               {product.matrices.map((matrix) => {

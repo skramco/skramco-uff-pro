@@ -8,7 +8,7 @@ export const va: ProductDetail = {
   href: "/matrix/va",
   positioning: "VA purchase and IRRRL for veterans and active duty. $0 down with full entitlement.",
   summary:
-    "VA is for veterans, active duty, Guard and Reserve, and eligible surviving spouses. Purchase and high-balance work when entitlement supports a $0-down primary residence. IRRRLs refinance an existing VA loan in Standard and High Balance, Fixed and ARM.",
+    "VA is for veterans, active duty, Guard and Reserve, and eligible surviving spouses. Purchase and high-balance work when entitlement supports a $0-down primary residence. IRRRLs refinance an existing VA loan in Standard and High Balance, fixed rate.",
   idealBorrower: "Veterans and active duty with full entitlement and $0 down.",
   idealBorrowerProfile:
     "Veterans, active duty, Guard/Reserve, and eligible surviving spouses. Primary residence. Use this when the borrower has a Certificate of Eligibility and you want $0 down with no PMI.",
@@ -26,12 +26,7 @@ export const va: ProductDetail = {
     { label: "VA funding fee", value: "2.15%–3.3% (exempt if disabled)" },
     { label: "Occupancy", value: "Primary residence; occupy within 60 days" },
   ],
-  offerings: [
-    "Standard Fixed & ARMs",
-    "High Balance Fixed & ARMs",
-    "IRRRL Standard Fixed & ARMs",
-    "IRRRL High Balance Fixed & ARMs",
-  ],
+  offerings: ["Standard Fixed", "High Balance Fixed", "IRRRL Standard Fixed", "IRRRL High Balance Fixed"],
   highlights: ["IRRRL"],
   image: {
     src: "/images/products/va.png",
