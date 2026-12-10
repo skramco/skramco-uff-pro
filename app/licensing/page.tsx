@@ -38,7 +38,7 @@ const licensedStatesData = [
     state: "Arizona",
     abbrev: "AZ",
     licenseType: "Mortgage Banker License",
-    licenseNumber: "BK-1027005",
+    licenseNumber: "BK-2015110",
     tradeNames: "UFF Express",
     regulatoryBodyName: "Arizona Department of Financial Institutions",
     regulatoryLink: "http://www.azdfi.gov/",
@@ -77,12 +77,12 @@ const licensedStatesData = [
   {
     state: "Connecticut",
     abbrev: "CT",
-    licenseType: "Mortgage Lender License", // Assuming common license type
-    licenseNumber: "N/A", // Not provided
+    licenseType: "Mortgage Lender License",
+    licenseNumber: "ML-34381",
     tradeNames: "None", // Not provided
     regulatoryBodyName: "NMLS Consumer Access",
     regulatoryLink: "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/34381",
-    active: false, // Assuming inactive as it was not in the previous active list
+    active: true,
   },
   {
     state: "Delaware",
@@ -192,13 +192,13 @@ const licensedStatesData = [
     tradeNames: "None",
     regulatoryBodyName: "Louisiana Office of Financial Institutions",
     regulatoryLink: "https://www.ofi.la.gov",
-    active: true,
+    active: false,
   },
   {
     state: "Maine",
     abbrev: "ME",
-    licenseType: "Supervised Lender License",
-    licenseNumber: "34381",
+    licenseType: "Supervised Lender License, NMLS #34381",
+    licenseNumber: "None",
     tradeNames: "None",
     regulatoryBodyName: "Maine Bureau of Consumer Credit Protection",
     regulatoryLink: "https://www.maine.gov/pfr/consumercredit",
@@ -267,12 +267,12 @@ const licensedStatesData = [
   {
     state: "Montana",
     abbrev: "MT",
-    licenseType: "Mortgage Lender License", // Assuming common license type
-    licenseNumber: "N/A", // Not provided
+    licenseType: "Mortgage Lender License",
+    licenseNumber: "34381",
     tradeNames: "None", // Not provided
     regulatoryBodyName: "Montana Division of Banking and Financial Institutions",
     regulatoryLink: "https://banking.mt.gov",
-    active: false, // Assuming inactive as it was not in the previous active list
+    active: true,
   },
   {
     state: "Nebraska",
@@ -288,7 +288,7 @@ const licensedStatesData = [
     state: "Nevada",
     abbrev: "NV",
     licenseType: "Mortgage Company License",
-    licenseNumber: "4944",
+    licenseNumber: "NMC-1197589",
     tradeNames: "None",
     regulatoryBodyName: "Nevada Division of Mortgage Lending",
     regulatoryLink: "https://mortgage.nv.gov",
@@ -439,9 +439,9 @@ const licensedStatesData = [
     abbrev: "TX",
     licenseType: "Mortgage Banker Registration (SML)",
     licenseNumber: "None",
-    tradeNames: "VFF United Fidelity Funding Corp.",
-    regulatoryBodyName: "Texas Office of Consumer Credit Commissioner",
-    regulatoryLink: "https://occc.texas.gov",
+    tradeNames: "UFF United Fidelity Funding Corp.",
+    regulatoryBodyName: "Texas Department of Savings and Mortgage Lending (Mortgage Banker Registration)",
+    regulatoryLink: "https://www.sml.texas.gov",
     active: true,
   },
   {

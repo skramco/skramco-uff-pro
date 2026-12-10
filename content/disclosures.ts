@@ -19,7 +19,7 @@ export const COMPANY_SUPPORT_EMAIL = "support@uff.loans"
 export const COMPANY_COMPLIANCE_EMAIL = "compliance@uff.loans"
 
 export const LICENSED_STATE_ABBREVS =
-  "AL, AZ, AR, CA, CO, FL, GA, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, NE, NV, NH, NJ, NM, NC, ND, OH, OK, OR, PA, SC, SD, TN, TX, VA, WA, WI"
+  "AL, AZ, AR, CA, CO, CT, FL, GA, ID, IL, IN, IA, KS, KY, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NC, ND, OH, OK, OR, PA, SC, SD, TN, TX, VA, WA, WI"
 
 /**
  * Full legal copy for /licensing only.
