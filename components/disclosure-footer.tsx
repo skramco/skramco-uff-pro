@@ -262,7 +262,7 @@ export function DisclosureFooter({ showNonQmIncomeAnalysis }: DisclosureFooterPr
             {FOOTER_LEGAL.washington}
           </p>
           <p>
-            <span className="font-semibold text-ink">State Licensing (39 states): </span>
+            <span className="font-semibold text-ink">State Licensing ({LICENSED_STATE_ABBREVS.split(", ").length} states): </span>
             United Fidelity Funding Corp., NMLS #{NMLS_ID}, is licensed in the following states:{" "}
             {LICENSED_STATE_ABBREVS}. Full license numbers and regulators are on{" "}
             <Link href="/licensing" className="text-ink underline underline-offset-2 hover:text-accent">
