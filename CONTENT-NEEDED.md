@@ -13,6 +13,7 @@ Placeholder stats and dates are live so you can scan the site and correct them. 
 | Lock desk | 8:00 AM – 6:00 PM CT; listed federal holidays; early close 2:00 PM CT | `content/lock-desk.ts` | Capital Markets |
 | Rate sheets | West/East August 26, 2026; 1.4 MB / 1.3 MB; West URL uffwest.com | `content/rate-sheets.ts` | Capital Markets |
 | Product overlays | Conventional 97% LTV; FHA 56.9% DTI; VA 580 / 60%; USDA 640 / 46% / 100% LTV; Non-QM 50% DTI, 90%/80% LTV | `content/products/*.ts` | Capital Markets |
+| Medical Professional overlays | 680 FICO; 95% LTV to $2,000,000 (50% DTI); 100% LTV to $1,500,000 at 680 and to $2,000,000 at 720 (45% DTI); reserves differ under and over 95% LTV | `content/products/medical-professional.ts` | Capital Markets |
 | Matrix dates / sizes | August 15, 2026; 2.1 / 1.9 / 1.6 / 1.4 MB | `content/products/*.ts` | Capital Markets |
 | Form last-updated | January 15, 2026 on all UFF PDFs | `content/forms.ts` | Ops |
 | Testimonials | Marcus / Elena placeholders with specific outcomes | `content/testimonials.ts` | Marketing |

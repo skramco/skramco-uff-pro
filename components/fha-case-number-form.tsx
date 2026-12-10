@@ -245,12 +245,6 @@ export function FHACaseNumberForm({ isOpen, onClose }: FHACaseNumberFormProps) {
                         Fixed
                       </Label>
                     </div>
-                    <div className="flex items-center space-x-2">
-                      <RadioGroupItem value="arm" id="arm" />
-                      <Label htmlFor="arm" className="font-normal">
-                        ARM
-                      </Label>
-                    </div>
                   </RadioGroup>
                 </div>
 

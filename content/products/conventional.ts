@@ -6,7 +6,7 @@ export const conventional: ProductDetail = {
   slug: "conventional",
   name: "Conventional",
   href: "/products",
-  positioning: "Agency fixed and ARM loans for documented W-2 and self-employed income, as little as 3% down.",
+  positioning: "Agency fixed-rate loans for documented W-2 and self-employed income, as little as 3% down.",
   summary:
     "Conventional is for borrowers who can document income the agency way: W-2s, tax returns, and a credit profile that supports full documentation. Standard and high-balance cover conforming and high-cost markets. First-time homebuyer and affordable housing executions help when the borrower needs a lower down payment or an income overlay conventional affordable programs allow.",
   idealBorrower: "Documented W-2 income, as little as 3% down.",
@@ -33,10 +33,10 @@ export const conventional: ProductDetail = {
     { label: "Occupancy", value: "Primary, second home, investment" },
   ],
   offerings: [
-    "Standard Fixed & ARMs",
-    "High Balance Fixed & ARMs",
+    "Standard Fixed",
+    "High Balance Fixed",
     "Affordable Housing Fixed",
-    "First-Time Homebuyer Fixed & ARMs",
+    "First-Time Homebuyer Fixed",
   ],
   highlights: ["First Time Homebuyer", "Affordable Housing"],
   image: {
@@ -49,5 +49,5 @@ export const conventional: ProductDetail = {
     "Recent pay stubs and bank statements",
     "Credit score typically 620 or higher",
   ],
-  relatedSlugs: ["fha", "hfa"],
+  relatedSlugs: ["fha"],
 }

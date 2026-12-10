@@ -91,7 +91,7 @@ const nextConfig = {
       },
       {
         source: "/loan-products/hfa",
-        destination: "https://go.uff.pro",
+        destination: "/products",
         statusCode: 301,
       },
       {
@@ -126,7 +126,7 @@ const nextConfig = {
       },
       {
         source: "/products/hfa",
-        destination: "https://go.uff.pro",
+        destination: "/products",
         statusCode: 301,
       },
       {

@@ -18,6 +18,7 @@ const STATIC_ROUTES = [
   "/resources/cheat-sheets/non-qm",
   "/calculators/non-qm/core/blended-income",
   "/loan-products/non-qm-core",
+  "/loan-products/medical-professional",
   "/matrix/va",
 ] as const
 

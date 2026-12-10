@@ -56,7 +56,7 @@ export default function VAMatrixPage() {
                   <td className="border-b border-hairline px-4 py-2 text-ink">Principal Residence</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">Cash-Out Refi (Type I)</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">1-4</td>
-                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed/ARM</td>
+                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">620</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">100%</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">100%</td>
@@ -67,7 +67,7 @@ export default function VAMatrixPage() {
                   <td className="border-b border-hairline px-4 py-2 text-ink">Principal Residence</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">Cash-Out Refi (Type II)</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">1-4</td>
-                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed/ARM</td>
+                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">620</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">100%</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">100%</td>
@@ -78,7 +78,7 @@ export default function VAMatrixPage() {
                   <td className="border-b border-hairline px-4 py-2 text-ink">Principal Residence</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">IRRRL</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">1-4</td>
-                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed/ARM</td>
+                  <td className="border-b border-hairline px-4 py-2 text-ink">Fixed</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">No min (unless qual)</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">Unlimited (balance + fees)</td>
                   <td className="border-b border-hairline px-4 py-2 text-ink">N/A</td>

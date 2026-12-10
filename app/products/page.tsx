@@ -9,7 +9,7 @@ import { PRO_PORTAL_LOGIN_URL, PRO_PORTAL_SIGNUP_URL } from "@/lib/pro-portal-ur
 export const metadata = pageMetadata({
   title: "Loan Products | UFF Wholesale",
   description:
-    "Wholesale loan products for every situation: Conventional, FHA, VA, USDA, Non-QM, DSCR investor, and HFA with DPA. United Fidelity Funding.",
+    "Wholesale loan products for every situation: Conventional, FHA, VA, USDA, Non-QM, DSCR investor, and Medical Professional. United Fidelity Funding.",
   path: "/products",
 })
 
@@ -36,8 +36,8 @@ export default function ProductsPage() {
         }
       >
         <p>
-          Loan products are the foundation of UFF. Conventional through government, Non-QM, investor DSCR, and HFA
-          with down payment assistance. PRO Portal is how you originate them. Piper stays on the file.
+          Loan products are the foundation of UFF. Conventional through government, Non-QM, investor DSCR, and
+          Medical Professional. PRO Portal is how you originate them. Piper stays on the file.
         </p>
       </PageHero>
 
