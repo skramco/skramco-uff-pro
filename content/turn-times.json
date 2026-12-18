@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17",
-  "asOfLabel": "December 17, 2026",
+  "asOf": "2026-12-18",
+  "asOfLabel": "December 18, 2026",
   "tiles": [
     {
       "key": "setup",
@@ -31,8 +31,8 @@
       "unit": "business days",
       "basis": "typical business time",
       "description": "After approval, once conditions are received",
-      "rangeLow": "8.7",
-      "rangeHigh": "15.2",
+      "rangeLow": "8.8",
+      "rangeHigh": "14.3",
       "rangeUnit": "business days"
     }
   ]
