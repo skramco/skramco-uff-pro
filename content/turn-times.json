@@ -1,38 +1,38 @@
 {
-  "asOf": "2026-12-18",
-  "asOfLabel": "December 18, 2026",
+  "asOf": "2026-12-21",
+  "asOfLabel": "December 21, 2026",
   "tiles": [
     {
       "key": "setup",
       "title": "Setup to underwriting",
-      "value": "2:44",
+      "value": "2:12",
       "unit": "hours:minutes",
       "basis": "typical business time",
       "description": "File set up and in front of an underwriter",
-      "rangeLow": "0:51",
-      "rangeHigh": "7:32",
+      "rangeLow": "0:36",
+      "rangeHigh": "9:01",
       "rangeUnit": "hours:minutes"
     },
     {
       "key": "uw",
       "title": "Underwriting decision",
-      "value": "6:16",
+      "value": "6:09",
       "unit": "hours:minutes",
       "basis": "typical business time",
       "description": "From submission to first decision",
-      "rangeLow": "4:37",
-      "rangeHigh": "9:47",
+      "rangeLow": "4:20",
+      "rangeHigh": "9:29",
       "rangeUnit": "hours:minutes"
     },
     {
       "key": "ctc",
       "title": "Clear to close",
-      "value": "11.8",
+      "value": "11.3",
       "unit": "business days",
       "basis": "typical business time",
       "description": "After approval, once conditions are received",
-      "rangeLow": "8.8",
-      "rangeHigh": "14.3",
+      "rangeLow": "8.6",
+      "rangeHigh": "13.6",
       "rangeUnit": "business days"
     }
   ]
