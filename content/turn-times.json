@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22",
-  "asOfLabel": "December 22, 2026",
+  "asOf": "2026-12-23",
+  "asOfLabel": "December 23, 2026",
   "tiles": [
     {
       "key": "setup",
@@ -27,12 +27,12 @@
     {
       "key": "ctc",
       "title": "Clear to close",
-      "value": "11.3",
+      "value": "11.8",
       "unit": "business days",
       "basis": "typical business time",
       "description": "After approval, once conditions are received",
-      "rangeLow": "8.9",
-      "rangeHigh": "13.6",
+      "rangeLow": "9.0",
+      "rangeHigh": "13.8",
       "rangeUnit": "business days"
     }
   ]
